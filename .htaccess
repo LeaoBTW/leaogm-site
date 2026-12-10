@@ -1,32 +1,38 @@
 # Hostinger (LiteSpeed/Apache) config for leaogm.com.br
-Options -Indexes
-DirectoryIndex index.html
-ErrorDocument 404 /index.html
+# Every rule is limited to the leaogm.com.br host, because the subdomain
+# sites live in subfolders of this public_html and would inherit it.
 
 RewriteEngine On
 
 # Force HTTPS and drop "www."
+RewriteCond %{HTTP_HOST} ^(www\.)?leaogm\.com\.br$ [NC]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
-RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+RewriteRule ^ https://leaogm.com.br%{REQUEST_URI} [L,R=301]
 
 # Short links
-RewriteRule ^curriculo/?$ /pt/curriculo/ [L,R=302]
-RewriteRule ^produtos/?$ /pt/produtos/ [L,R=302]
-RewriteRule ^resume/?$ /en/resume/ [L,R=302]
-RewriteRule ^products/?$ /en/products/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
+RewriteRule ^(pt/)?curriculo/?$ /pt/curriculo/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
+RewriteRule ^(pt/)?produtos/?$ /pt/produtos/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
+RewriteRule ^(en/)?resume/?$ /en/resume/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
+RewriteRule ^(en/)?products/?$ /en/products/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
 RewriteRule ^en/curriculo/?$ /en/resume/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
 RewriteRule ^en/produtos/?$ /en/products/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
 RewriteRule ^pt/resume/?$ /pt/curriculo/ [L,R=302]
+RewriteCond %{HTTP_HOST} ^leaogm\.com\.br$ [NC]
 RewriteRule ^pt/products/?$ /pt/produtos/ [L,R=302]
 
-# Keep source/build files private
-RewriteRule ^(src|tools)(/|$) - [F,L]
-RewriteRule ^(README\.md|vercel\.json)$ - [F,L]
-
-<IfModule mod_headers.c>
-  <FilesMatch "\.(jpg|png|svg|pdf|css|js)$">
-    Header set Cache-Control "public, max-age=604800"
-  </FilesMatch>
-</IfModule>
+<If "%{HTTP_HOST} =~ /^(www\.)?leaogm\.com\.br$/i">
+  ErrorDocument 404 /index.html
+  <IfModule mod_headers.c>
+    <FilesMatch "\.(jpg|png|svg|pdf|css|js)$">
+      Header set Cache-Control "public, max-age=604800"
+    </FilesMatch>
+  </IfModule>
+</If>
