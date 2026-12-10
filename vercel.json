@@ -1,5 +1,16 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/curriculo", "destination": "/pt/curriculo", "permanent": false },
+    { "source": "/produtos", "destination": "/pt/produtos", "permanent": false },
+    { "source": "/resume", "destination": "/en/resume", "permanent": false },
+    { "source": "/products", "destination": "/en/products", "permanent": false },
+    { "source": "/en/curriculo", "destination": "/en/resume", "permanent": false },
+    { "source": "/en/produtos", "destination": "/en/products", "permanent": false },
+    { "source": "/pt/resume", "destination": "/pt/curriculo", "permanent": false },
+    { "source": "/pt/products", "destination": "/pt/produtos", "permanent": false }
+  ],
   "headers": [
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
   ]
