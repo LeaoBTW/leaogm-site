@@ -70,7 +70,7 @@
  "home.resume": "Currículo",
  "home.resumeD": "Para recrutadores e empresas contratando: experiência, projetos, habilidades e um PDF para baixar.",
  "home.products": "Produtos",
- "home.productsD": "Apps e ferramentas que construí e que pessoas usam todo dia, e o que posso construir para você.",
+ "home.productsD": "Sites, apps e ferramentas que construí e que pessoas usam todo dia, e o que posso construir para você.",
  "prod.title": "Produtos",
  "prod.sub": "Coisas que construí e coloquei no ar, usadas por gente de verdade. Algumas dá pra testar agora, de graça.",
  "prod.try": "Testar grátis",
@@ -82,6 +82,10 @@
  "prod.p3.badge": "Web · feito para a Prefeitura de Juiz de Fora",
  "prod.p3.desc": "Tutoriais passo a passo que ajudam os servidores da saúde a aprender os sistemas que usam todo dia, com área administrativa para a equipe publicar novos guias sem precisar de um programador.",
  "prod.cta.badge": "A próxima ideia é sua?",
- "prod.cta.title": "Precisa de um sistema interno, um dashboard ou uma automação?",
- "prod.cta.desc": "Construo apps web, automações em Python e dashboards de dados para equipes cansadas de planilha. Me conta o que está te atrasando."
+ "prod.cta.title": "Precisa de um site, um sistema interno ou uma automação?",
+ "prod.cta.desc": "Faço sites, apps web, automações em Python e dashboards de dados. Me conta o que você precisa.",
+ "prod.p4.badge": "Sites · sob medida",
+ "prod.p4.title": "Sites para profissionais e pequenos negócios",
+ "prod.p4.desc": "Sites feitos do zero, rápidos no celular, com contato pelo WhatsApp, pedido de orçamento e o básico de Google, além da configuração de domínio e hospedagem. Exemplo: o site que fiz para o violinista Tibério Magalhães.",
+ "prod.p4.see": "Ver o exemplo"
 }
