@@ -54,6 +54,11 @@ def build(page, lang):
         target = el['data-link']
         el['href'] = ROUTES[page][other] if target == 'alt' else ROUTES[target][i]
         del el['data-link']
+    if lang == 'pt':
+        for el in soup.select('[data-wa]'):
+            el['href'] = el['href'].split('?')[0] + '?text=' + ('Oi%20Gabriel!%20Vi%20seu%20site%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio.' if 'website%20for' in el['href'] else 'Oi%20Gabriel!%20Vi%20seu%20site%20e%20queria%20conversar%20sobre%20um%20projeto.')
+    for el in soup.select('[data-wa]'):
+        del el['data-wa']
     for el in soup.select('.cv-link'):
         el['href'] = CV[lang]
     out = ROOT / ROUTES[page][i].strip('/') / 'index.html'

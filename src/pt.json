@@ -87,5 +87,13 @@
  "prod.p4.badge": "Sites · sob medida",
  "prod.p4.title": "Sites para profissionais e pequenos negócios",
  "prod.p4.desc": "Sites feitos do zero, rápidos no celular, com contato pelo WhatsApp, pedido de orçamento e o básico de Google, além da configuração de domínio e hospedagem. Exemplo: o site que fiz para o violinista Tibério Magalhães.",
- "prod.p4.see": "Ver o exemplo"
+ "prod.p4.see": "Ver o exemplo",
+ "pitch.eyebrow": "Sites para pequenos negócios",
+ "pitch.title": "Quer seu pequeno negócio <br>com o próprio site?",
+ "pitch.sub": "Eu desenho e construo do zero: rápido no celular, com botão de WhatsApp, seus serviços, fotos e localização, e ainda deixo domínio e hospedagem configurados. Você só precisa me contar sobre o seu negócio.",
+ "pitch.p1": "Design sob medida, nada de modelo pronto",
+ "pitch.p2": "Seu cliente fala com você no WhatsApp em um toque",
+ "pitch.p3": "Domínio, hospedagem e HTTPS configurados",
+ "pitch.btn": "Me chama no WhatsApp",
+ "pitch.example": "Ver um site que eu fiz"
 }

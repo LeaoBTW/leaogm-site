@@ -213,3 +213,16 @@ main>section{max-width:var(--max);margin:0 auto;padding:0 20px}
   .choices,.prod-grid{grid-template-columns:1fr}
   .prod-hero{padding-top:110px!important}
 }
+
+/* ---------- products pitch ---------- */
+.pitch{padding-top:150px!important;min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.pitch h1{font-family:var(--serif);font-weight:700;font-size:clamp(40px,6.4vw,78px);line-height:1.02;letter-spacing:-.02em;margin:22px 0 18px}
+.pitch .eyebrow,.pitch .cta{align-self:flex-start}
+.pitch .lede{font-size:17px;max-width:58ch;margin:0 0 22px}
+.pitch-points{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.pitch-points li{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(7,8,12,.45);color:#d8d3c6}
+.pitch-points li::before{content:"✓";color:var(--gold);margin-right:8px}
+.btn-whats{background:#25d366;color:#06240f;box-shadow:0 8px 28px -10px rgba(37,211,102,.65)}
+.btn-whats:hover{background:#2ee070}
+.prod-intro{padding-top:40px!important}
+@media (max-width:900px){.pitch{padding-top:120px!important;min-height:auto}.pitch h1 br{display:none}}
